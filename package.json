@@ -1,0 +1,50 @@
+{
+  "name": "lisp-rainbow-background",
+  "displayName": "Lisp Rainbow Background",
+  "description": "High-contrast rainbow background for bracket depth. Optimized for Lisp, Scheme, and Clojure.",
+  "version": "1.0.0",
+  "publisher": "lu96-wow",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lu96-wow/bracket-depth-background.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "lisp",
+    "scheme",
+    "clojure",
+    "racket",
+    "brackets",
+    "rainbow",
+    "background",
+    "nested",
+    "parentheses",
+    "dark-theme"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "22.x",
+    "typescript": "^5.0.0",
+    "@vscode/vsce": "^2.0.0",
+    "eslint": "^9.0.0",
+    "typescript-eslint": "^8.0.0"
+  }
+}
